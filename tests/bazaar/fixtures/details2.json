@@ -1,0 +1,121 @@
+{
+  "properties": null,
+  "noiseRootField": "ignored",
+  "singleReply": {
+    "appDetailsV2Reply": {
+      "meta": {
+        "name": "Example App",
+        "email": "contact@example.com",
+        "shortDescription": "Synthetic app details fixture.",
+        "author": {
+          "name": "Example Developer",
+          "slug": "developer_apps/?slug=dev1"
+        },
+        "payment": {
+          "price": 0,
+          "priceBeforeDiscount": -1,
+          "priceString": "0"
+        },
+        "category": {
+          "name": "Tools",
+          "slug": "category/?cat=tools"
+        },
+        "installCount": {
+          "range": "۱۰۰٬۰۰۰"
+        },
+        "unusedMetaBlock": {
+          "flag": true,
+          "count": 42
+        }
+      },
+      "package": {
+        "id": 10001,
+        "name": "com.example.app",
+        "size": "1234567",
+        "versionCode": 100,
+        "versionName": "۱.۰۰",
+        "lastUpdated": "1405-01-01",
+        "incompatibilityInfo": {
+          "isIncompatible": false,
+          "incompatibilityMessage": ""
+        },
+        "permissions": [
+          "android.permission.INTERNET",
+          "android.permission.ACCESS_NETWORK_STATE"
+        ],
+        "signatures": [
+          "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        ],
+        "minimumSDKVersion": "21",
+        "unusedPkgFlag": "ignored"
+      },
+      "extraContentPageBodyInfo": {
+        "pageBody": {
+          "rows": [
+            {
+              "simpleAppList": {
+                "apps": [
+                  {
+                    "info": {
+                      "packageName": "com.example.neighbor1"
+                    }
+                  },
+                  {
+                    "info": {
+                      "packageName": "com.example.neighbor2"
+                    }
+                  },
+                  {
+                    "info": {
+                      "packageName": "com.example.app"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "afterInstallTapBelowExtraContentPageBodyInfo": {
+        "pageBody": {
+          "rows": [
+            {
+              "simpleAppList": {
+                "apps": [
+                  {
+                    "info": {
+                      "packageName": "com.example.neighbor2"
+                    }
+                  },
+                  {
+                    "info": {
+                      "packageName": "com.example.neighbor3"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "moreAppsExtraContentPageBodyInfo": {
+        "pageBody": {
+          "rows": [
+            {
+              "simpleAppList": {
+                "apps": [
+                  {
+                    "info": {
+                      "packageName": "com.example.neighbor4"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "unusedReplyNoise": [1, 2, 3]
+    }
+  }
+}

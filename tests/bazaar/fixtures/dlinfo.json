@@ -1,0 +1,26 @@
+{
+  "properties": null,
+  "noiseRoot": "ignored",
+  "singleReply": {
+    "appDownloadInfoReply": {
+      "hashCode": "1234567890abcdef1234567890abcdef12345678",
+      "cdnPrefix": [
+        "https://cdn1.example.invalid/"
+      ],
+      "packageSize": "1234567",
+      "versionCode": 100,
+      "hasSplits": false,
+      "hasAdditionalFiles": false,
+      "splits": [],
+      "additionalFiles": [],
+      "fullPathUrls": [
+        "https://cdn1.example.invalid/apks/example_100.apk?expire=1900000000&sig=fake_sig_1&a=.apk",
+        "https://cdn2.example.invalid/apks/example_100.apk?hash=fake_sig_2&expires=1900000000&a=.apk"
+      ],
+      "appName": "Example App",
+      "unusedField": {
+        "ignored": true
+      }
+    }
+  }
+}

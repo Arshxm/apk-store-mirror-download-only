@@ -1,0 +1,13 @@
+# Created in ./data/config.yaml on first start. Edit it, then: docker compose restart
+store: "bazaar"
+user_agent: "APKMirror/0.1 (docker; contact: you@example.com)"
+
+paths:
+  downloads: /data/downloads
+  db: /state/mirror.db
+  seeds: /data/seeds.txt
+  logs: /data/logs
+  raw_details: /data/raw_details
+  all_folder: all
+
+min_free_space_gb: 5

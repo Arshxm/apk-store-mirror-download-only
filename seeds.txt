@@ -1,0 +1,3 @@
+# Seed package names (one per line; comments start with #)
+# Add Android package names below, one per line, e.g.:
+# com.example.app

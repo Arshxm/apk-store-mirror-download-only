@@ -1,0 +1,13 @@
+#!/bin/sh
+# Runs mirror.py with the container's config, as PUID:PGID when started as root.
+set -eu
+APP_DIR="${APP_DIR:-/app}"
+DATA_DIR="${DATA_DIR:-/data}"
+PUID="${PUID:-1000}"
+PGID="${PGID:-1000}"
+PYTHON="${PYTHON:-python}"
+export HOME=/tmp
+if [ "$(id -u)" = "0" ] && [ "$PUID" != "0" ]; then
+  exec setpriv --reuid="$PUID" --regid="$PGID" --clear-groups "$PYTHON" "$APP_DIR/mirror.py" --config "$DATA_DIR/config.yaml" "$@"
+fi
+exec "$PYTHON" "$APP_DIR/mirror.py" --config "$DATA_DIR/config.yaml" "$@"

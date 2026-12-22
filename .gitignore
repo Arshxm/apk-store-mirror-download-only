@@ -1,0 +1,44 @@
+# Downloaded APKs and runtime data
+runtime/
+downloads*/
+data/
+raw_details/
+phase0_out/
+_orphans/
+*.apk
+*.apks
+*.xapk
+*.obb
+*.part
+*.partdir/
+*.json.tmp
+
+# Databases
+*.db
+*.db-wal
+*.db-shm
+
+# Logs and runtime state
+logs*/
+*.log
+heartbeat.txt
+status.txt
+mirror.lock
+
+# Local configuration and secrets
+config.yaml
+.env
+.env.*
+*.pem
+*.key
+
+# Python / virtualenvs / IDEs / OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

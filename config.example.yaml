@@ -1,0 +1,55 @@
+# Copy to config.yaml and adjust before running.
+# Do NOT commit config.yaml (it is gitignored).
+
+store: "bazaar"
+
+# API base URL override (leave empty to use the default Cafe Bazaar endpoint).
+api_base_url: ""
+
+# Identify yourself politely when contacting Cafe Bazaar.
+user_agent: "APKMirror/0.1 (research mirror; contact: you@example.com)"
+
+# Cafe Bazaar device profile
+profile:
+  sdk: 33
+  cpu: "arm64-v8a,armeabi-v7a,armeabi"
+
+paths:
+  downloads: "downloads"
+  db: "mirror.db"
+  seeds: "seeds.txt"
+  logs: "logs"
+  raw_details: "raw_details"
+  all_folder: "all"       # target of `mirror.py consolidate` (inside downloads/)
+
+naming:
+  pattern: "{app_name}_{version_name}"  # placeholders: {app_name} {version_name} {version_code} {package}
+  app_name_max_length: 60
+  ascii_only: false
+
+rate:
+  requests_per_second: 1.0
+  jitter: 0.3
+  max_backoff_seconds: 300
+
+download:
+  retries_per_mirror: 3
+  backoff_base_seconds: 2.0
+  chunk_kb: 256
+  connect_timeout_seconds: 10
+  read_timeout_seconds: 60
+
+min_free_space_gb: 5.0
+store_raw_details: false
+download_enabled: true    # set false for discovery/metadata only
+
+recheck:
+  base_interval_hours: 24
+  growth: 2.0
+  max_interval_days: 30
+  unavailable_interval_days: 7
+  failure_base_minutes: 15
+  failure_max_hours: 24
+  share: 0.2
+
+summary_interval_seconds: 300

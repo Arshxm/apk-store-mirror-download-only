@@ -1,0 +1,17 @@
+services:
+  mirror:
+    build: .
+    image: apk-store-mirror:latest
+    container_name: apk-store-mirror
+    restart: unless-stopped
+    stop_grace_period: 90s
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: "UTC"
+    volumes:
+      - ./data:/data
+      - mirror-state:/state
+
+volumes:
+  mirror-state:
